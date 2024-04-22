@@ -1,13 +1,14 @@
 Study Materials:
 
 # Videos
-[2015](https://www.youtube.com/watch?v=I2aoeur8SfQ&list=PLK06XT3hFPzjCtPI9gufwId_22i1BEZvT&index=1)
-[2016 SU](https://www.youtube.com/watch?v=M0qwLXkt9rY&list=PLK06XT3hFPzilgF1mi_hHqcXO1-o_8OEe)
-[2016 FA](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe)
+* [2015](https://www.youtube.com/watch?v=I2aoeur8SfQ&list=PLK06XT3hFPzjCtPI9gufwId_22i1BEZvT&index=1)
+* [2016 SU](https://www.youtube.com/watch?v=M0qwLXkt9rY&list=PLK06XT3hFPzilgF1mi_hHqcXO1-o_8OEe)
+* [2016 FA](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe)
 
 # Exam materials
 ## 2015
-* Prepare for midterm: https://youtu.be/pXF3QeCsSkc?si=ktcH2HkYqV1V0MbW (CSE 340 11-16-15 Lecture: "Preparing for Midterm 2" - TOO BLURY)
+* Prepare for midterm: https://youtu.be/pXF3QeCsSkc?si=ktcH2HkYqV1V0MbW 
+  * (CSE 340 11-16-15 Lecture: "Preparing for Midterm 2" - TOO BLURY)
 * [2015 DEC Midterm 2 review](https://youtu.be/S6KjPXMY8jc?si=YuaJsWMaWDN5it0n)
 * [2015 TA Issac midterm review](https://youtu.be/gQTIde1RR9c?si=-1i6n1zV1wRJ37H4)
 
