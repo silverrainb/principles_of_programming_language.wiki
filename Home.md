@@ -9,15 +9,13 @@ Study Materials:
 * [2015 DEC Midterm 2 review](https://youtu.be/S6KjPXMY8jc?si=YuaJsWMaWDN5it0n)
 * [2015 TA Issac midterm review](https://youtu.be/gQTIde1RR9c?si=-1i6n1zV1wRJ37H4)
 
-## 2016 FA
+## 2016
 * Prepare for midterm: https://youtu.be/pXF3QeCsSkc?si=ktcH2HkYqV1V0MbW (CSE 340 11-16-15 Lecture: "Preparing for Midterm 2" - TOO BLURY)
-* Midterm 1 review: https://youtu.be/Y84LdVk3QWQ?si=a0OzioT6d3UajWt3
-* Midterm 2 review: https://youtu.be/jLDy4Q3LNzI?si=RqBHje0yYEHdn4rS
-* Midterm 3 review: https://youtu.be/GjFDlEydynA?si=evg4zgjNRuPrbKxP
-
-## 2016 SU
-* Midterm 3 review: https://youtu.be/zcf3LlVHTrM?si=qsb5ijAGiosa6bOd
-* Final discussion and review: https://youtu.be/vuJ31MKwdrQ?si=IW4cyV0MfPz8HAP7
+* [Midterm 1 review Feb 2016](https://youtu.be/Y84LdVk3QWQ?si=a0OzioT6d3UajWt3)
+* [Midterm 2 review March 2016](https://youtu.be/jLDy4Q3LNzI?si=RqBHje0yYEHdn4rS)
+* [Midterm 3 review Apr 2016](https://youtu.be/GjFDlEydynA?si=evg4zgjNRuPrbKxP)
+* [Midterm review Nov 2016](https://youtu.be/zcf3LlVHTrM?si=qsb5ijAGiosa6bOd)
+* [Final discussion and review Dec 2016](https://youtu.be/vuJ31MKwdrQ?si=IW4cyV0MfPz8HAP7)
 
 # Slides
 https://adamdoupe.com/teaching/
