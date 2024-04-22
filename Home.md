@@ -27,3 +27,5 @@ Study Materials:
 * https://owenarden.github.io/cse116-fall19/slides/haskell.key.pdf
 * https://www.cs.cornell.edu/courses/cs3110/2009sp/recitations/rec02.html
 * https://opendsa.cs.vt.edu/ODSA/Books/PL/html/Semantics.html
+* http://www.cs.columbia.edu/~aho/cs3261/Lectures/L24-Lambda_Calculus_II.html
+* https://stackoverflow.com/questions/64899473/how-to-apply-just-one-beta-reduction-to-%CE%BBy-%CE%BBx-%CE%BBy-yxyz
