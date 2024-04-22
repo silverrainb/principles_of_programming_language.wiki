@@ -2,7 +2,8 @@ Study Materials:
 
 # Videos
 [2015](https://www.youtube.com/watch?v=I2aoeur8SfQ&list=PLK06XT3hFPzjCtPI9gufwId_22i1BEZvT&index=1)
-[2016](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe)
+[2016 SU](https://www.youtube.com/watch?v=M0qwLXkt9rY&list=PLK06XT3hFPzilgF1mi_hHqcXO1-o_8OEe)
+[2016 FA](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe)
 
 # Exam materials
 ## 2015
@@ -18,10 +19,10 @@ Study Materials:
 * [Final discussion and review Dec 2016](https://youtu.be/vuJ31MKwdrQ?si=IW4cyV0MfPz8HAP7)
 
 # Slides
-https://adamdoupe.com/teaching/
+* https://adamdoupe.com/teaching/
 
 # Other materials
-https://owenarden.github.io/cse116-fall19/slides/lambda.key.pdf
-https://owenarden.github.io/cse116-fall19/slides/haskell.key.pdf
-https://www.cs.cornell.edu/courses/cs3110/2009sp/recitations/rec02.html
-https://opendsa.cs.vt.edu/ODSA/Books/PL/html/Semantics.html
+* https://owenarden.github.io/cse116-fall19/slides/lambda.key.pdf
+* https://owenarden.github.io/cse116-fall19/slides/haskell.key.pdf
+* https://www.cs.cornell.edu/courses/cs3110/2009sp/recitations/rec02.html
+* https://opendsa.cs.vt.edu/ODSA/Books/PL/html/Semantics.html
