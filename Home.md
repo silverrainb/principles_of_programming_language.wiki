@@ -1,12 +1,11 @@
 Study Materials:
+
 # Videos
-2015
-https://www.youtube.com/watch?v=I2aoeur8SfQ&list=PLK06XT3hFPzjCtPI9gufwId_22i1BEZvT&index=1
-2016
-https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe
+[2015](https://www.youtube.com/watch?v=I2aoeur8SfQ&list=PLK06XT3hFPzjCtPI9gufwId_22i1BEZvT&index=1)
+[2016](https://www.youtube.com/playlist?list=PLK06XT3hFPzj4H_-sK-_5rfi4tpCbgdYe)
 
 # Exam materials
-2015
+## 2015
 Prepare for midterm: https://youtu.be/pXF3QeCsSkc?si=ktcH2HkYqV1V0MbW (TOO BLURY)
 Midterm 2 review: https://youtu.be/S6KjPXMY8jc?si=YuaJsWMaWDN5it0n
 TA midterm review: https://youtu.be/gQTIde1RR9c?si=-1i6n1zV1wRJ37H4
