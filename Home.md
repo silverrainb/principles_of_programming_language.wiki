@@ -29,3 +29,4 @@ Study Materials:
 * https://opendsa.cs.vt.edu/ODSA/Books/PL/html/Semantics.html
 * http://www.cs.columbia.edu/~aho/cs3261/Lectures/L24-Lambda_Calculus_II.html
 * https://stackoverflow.com/questions/64899473/how-to-apply-just-one-beta-reduction-to-%CE%BBy-%CE%BBx-%CE%BBy-yxyz
+* https://pages.cs.wisc.edu/~horwitz/CS704-NOTES/1.LAMBDA-CALCULUS.html
