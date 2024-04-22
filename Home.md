@@ -32,3 +32,4 @@ Study Materials:
 * https://pages.cs.wisc.edu/~horwitz/CS704-NOTES/1.LAMBDA-CALCULUS.html
 * https://ycpcs.github.io/cs340-fall2016/lectures/lecture05.html
 * http://www.cs.cornell.edu/courses/cs412/2007sp/lectures/lec07.pdf
+* https://quizlet.com/437320736/midterm-exam-flash-cards/
